@@ -1,0 +1,46 @@
+e:/PROJECT/Maruti Suzuki/
+COMPLETE_EXPLANATION.md
+IMPLEMENTATION_SUMMARY.md
+main.py
+QUICKSTART.md
+README.md
+requirements.txt
+test_api_generation.py
+agents/
+	__init__.py
+	base_agent.py
+	code_gen_agent.py
+	design_agent.py
+	devops_agent.py
+	documentation_agent.py
+	observability_agent.py
+	requirements_agent.py
+	security_agent.py
+	testing_agent.py
+	__pycache__/
+config/
+	__init__.py
+	settings.py
+docs/
+examples/
+	generate_configurator_apis.py
+	generate_feedback_apis.py
+	generate_inventory_apis.py
+	generate_msds_apis.py
+	README.md
+logs/
+orchestrator/
+	__init__.py
+	api.py
+	hilt_interface.py
+	workflow_engine.py
+	__pycache__/
+output/
+templates/
+	__init__.py
+	microservice_template.py
+	__pycache__/
+utils/
+	__init__.py
+	logger.py
+	__pycache__/
